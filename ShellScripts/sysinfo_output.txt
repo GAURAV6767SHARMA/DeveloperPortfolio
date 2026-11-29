@@ -1,0 +1,18 @@
+================================
+     SYSTEM INFORMATION REPORT
+================================
+Name: Gaurav Sharma
+Roll Number: 2601010141
+Date: Sun Nov 29 16:20:36 IST 2026
+
+CPU Information
+CPU Model:
+model name	: AMD Ryzen 5 7535HS with Radeon Graphics        
+Number of Cores:
+12
+
+Memory Information
+
+Top 3 Processes by CPU Usage
+
+Report generated successfully.
