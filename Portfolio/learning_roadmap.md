@@ -28,3 +28,4 @@
 - Improve problem-solving skills.
 - Build a strong project portfolio.
 - Prepare for internships and technical interviews.
+Portfolio project completed
