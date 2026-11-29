@@ -48,3 +48,4 @@ This repository contains my beginner developer portfolio and coursework, includi
 ## Learning Goals
 I am continuously improving my programming, problem-solving, and software development skills by practising coding and building projects.
 
+## Project Status: Completed
